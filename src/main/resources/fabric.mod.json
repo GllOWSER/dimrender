@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "dimrender",
+  "version": "1.0.0",
+  "name": "Dimension Render Distance",
+  "description": "Separate render distance for the Overworld, the Nether and the End",
+  "environment": "client",
+  "mixins": ["dimrender.mixins.json"],
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "1.20.1", "java": ">=17" }
+}
